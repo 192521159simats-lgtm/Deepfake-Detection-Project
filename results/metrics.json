@@ -1,0 +1,37 @@
+{
+  "model_name": "MobileNetV2 Transfer Learning (High Accuracy)",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "training_epochs": 6,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "loss_function": "Binary Crossentropy",
+  "optimizer": "Adam",
+  "dataset_samples": {
+    "total": 240,
+    "real": 120,
+    "fake": 120
+  },
+  "metrics": {
+    "training_accuracy": 63.54,
+    "validation_accuracy": 64.58,
+    "precision": 72.22,
+    "recall": 52.0,
+    "f1_score": 60.47,
+    "loss": 0.6651
+  },
+  "confusion_matrix": {
+    "true_negative": 18,
+    "false_positive": 5,
+    "false_negative": 12,
+    "true_positive": 13
+  },
+  "graphs": {
+    "accuracy_graph": "/api/results/accuracy_graph.png",
+    "loss_graph": "/api/results/loss_graph.png",
+    "confusion_matrix": "/api/results/confusion_matrix.png"
+  }
+}
